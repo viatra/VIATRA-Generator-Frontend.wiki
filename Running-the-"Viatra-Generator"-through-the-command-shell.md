@@ -29,10 +29,10 @@ The default name of this folder is "test"
 
 **2)** Move to the directory "/test/configs" and open the "generation.vsconfig" file in a text editor of your choice. Change the following lines of code: 
 
-config = {
+`config = {
         runtime = 10000,
-        log-level = *normal* --> *none*
-    }
+        log-level = _normal_ --> **none**
+    }`
 
 This is to avoid a common "Exception in Thread" error.
 
