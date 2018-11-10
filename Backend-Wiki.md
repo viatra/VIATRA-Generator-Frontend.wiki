@@ -10,9 +10,11 @@ Every reference of one of the mentioned files should be referenced by using the 
 If a reference to `some_file.xmi` is needed, then reference the file as `##some_file.xmi`.
 
 For example,
-`import epackage "/inputs/storage/FamMetamodel.ecore"`
-Becomes
-`import epackage "##FamMetamodel.ecore"`
+```
+import epackage "/inputs/storage/FamMetamodel.ecore"
+
+import epackage "##FamMetamodel.ecore"
+```
 
 
 # Controllers
