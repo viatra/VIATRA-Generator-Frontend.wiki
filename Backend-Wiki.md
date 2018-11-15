@@ -1,11 +1,12 @@
 # Routes
+## POST:   /generate-model?logicalName=<logical_name>
 Currently, the backend accepts a `multipart/formdata` request with only one field:
 ```
 {
   generator_inputs: array
 }
 ```
-Which will be an array of 4 files:
+Which will contain a maximum of 4 files:
  * <some_file>.xmi
  * <some_file>.ecore
  * <some_file>.vql
@@ -18,7 +19,9 @@ If a reference to `<some_file>.xmi` is needed, then reference the file as `##<so
 For example,
 ```
 import epackage "/inputs/storage/FamMetamodel.ecore"
-Becomes -->
+```
+becomes
+```
 import epackage "##FamMetamodel.ecore"
 ```
 
