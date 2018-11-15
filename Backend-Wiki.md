@@ -1,5 +1,11 @@
 # Routes
-Currently, the backend only accepts a maximum of 4 files to the request:
+Currently, the backend accepts a `multipart/formdata` request with only one field:
+```
+{
+  generator_inputs: array
+}
+```
+Which will be an array of 4 files:
  * <some_file>.xmi
  * <some_file>.ecore
  * <some_file>.vql
